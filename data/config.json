@@ -1,0 +1,158 @@
+{
+  "seed": 42,
+  "first_report": "2024-01-31",
+  "n_dates": 36,
+  "burn_in": 60,
+  "issuance_per_month": 400,
+  "key_rate_base": 7.5,
+  "key_rate_path": {
+    "12": 9.5,
+    "13": 11.5,
+    "14": 13.0,
+    "15": 15.0,
+    "16": 16.0
+  },
+  "e1_issuance_mult": 0.8,
+  "e1_ipoteka_share_mult": 0.5,
+  "e1_risk_mult": 1.15,
+  "e2_start": 18,
+  "e2_strength": 1.0,
+  "e3_start": 24,
+  "e3_share": 0.4,
+  "q_restructure_share": 0.25,
+  "q_writeoff_dpd": 360,
+  "load_incidents": [
+    [
+      9,
+      "Карточный процессинг",
+      "Операции",
+      0.55
+    ],
+    [
+      27,
+      "Кредитная система ЮЛ",
+      "Договоры",
+      2.0
+    ]
+  ],
+  "products": {
+    "POTREB": {
+      "share": 0.38,
+      "amount_median": 300000,
+      "amount_sigma": 0.6,
+      "amount_min": 30000,
+      "amount_max": 5000000,
+      "terms": [
+        12,
+        24,
+        36,
+        48,
+        60
+      ],
+      "term_p": [
+        0.1,
+        0.25,
+        0.3,
+        0.15,
+        0.2
+      ],
+      "spread": 9.0,
+      "spread_sd": 2.0,
+      "p_miss": 0.022,
+      "p_cure": 0.25,
+      "p_prepay": 0.02
+    },
+    "IPOTEKA": {
+      "share": 0.15,
+      "amount_median": 4500000,
+      "amount_sigma": 0.5,
+      "amount_min": 800000,
+      "amount_max": 40000000,
+      "terms": [
+        120,
+        180,
+        240,
+        300
+      ],
+      "term_p": [
+        0.15,
+        0.3,
+        0.3,
+        0.25
+      ],
+      "spread": 2.5,
+      "spread_sd": 1.0,
+      "p_miss": 0.006,
+      "p_cure": 0.35,
+      "p_prepay": 0.008
+    },
+    "AUTO": {
+      "share": 0.15,
+      "amount_median": 1500000,
+      "amount_sigma": 0.45,
+      "amount_min": 300000,
+      "amount_max": 10000000,
+      "terms": [
+        36,
+        48,
+        60,
+        72,
+        84
+      ],
+      "term_p": [
+        0.15,
+        0.25,
+        0.3,
+        0.15,
+        0.15
+      ],
+      "spread": 5.0,
+      "spread_sd": 1.5,
+      "p_miss": 0.012,
+      "p_cure": 0.3,
+      "p_prepay": 0.015
+    },
+    "CARD": {
+      "share": 0.17,
+      "amount_median": 150000,
+      "amount_sigma": 0.6,
+      "amount_min": 20000,
+      "amount_max": 2000000,
+      "terms": [
+        0
+      ],
+      "term_p": [
+        1.0
+      ],
+      "spread": 20.0,
+      "spread_sd": 4.0,
+      "p_miss": 0.026,
+      "p_cure": 0.25,
+      "p_prepay": 0.01
+    },
+    "MSB": {
+      "share": 0.15,
+      "amount_median": 8000000,
+      "amount_sigma": 1.0,
+      "amount_min": 500000,
+      "amount_max": 300000000,
+      "terms": [
+        12,
+        24,
+        36,
+        60
+      ],
+      "term_p": [
+        0.25,
+        0.3,
+        0.3,
+        0.15
+      ],
+      "spread": 4.0,
+      "spread_sd": 1.5,
+      "p_miss": 0.016,
+      "p_cure": 0.25,
+      "p_prepay": 0.015
+    }
+  }
+}
