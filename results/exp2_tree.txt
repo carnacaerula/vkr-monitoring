@@ -1,0 +1,21 @@
+Доля верно описанных договоров: 0.993
+
+|--- rate_orig <= 20.7
+|   |--- months_on_book <= 18.5
+|   |   |--- term_months <= 42.0
+|   |   |   |--- class: 2
+|   |   |--- term_months >  42.0
+|   |   |   |--- class: 0
+|   |--- months_on_book >  18.5
+|   |   |--- months_on_book <= 22.5
+|   |   |   |--- class: 0
+|   |   |--- months_on_book >  22.5
+|   |   |   |--- class: 0
+|--- rate_orig >  20.7
+|   |--- rate_orig <= 32.4
+|   |   |--- months_on_book <= 24.5
+|   |   |   |--- class: 2
+|   |   |--- months_on_book >  24.5
+|   |   |   |--- class: 0
+|   |--- rate_orig >  32.4
+|   |   |--- class: 1

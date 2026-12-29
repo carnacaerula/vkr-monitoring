@@ -1,0 +1,4 @@
+﻿check,python,database,match,seconds,max_abs_diff,cluster_members
+загрузка срезов,460123,460123,True,5.7854,,
+PSI: Python и функция psi_sql,12,12,True,,0.0000,
+запись метрик и кластеров,3360,3360,True,,,383739.0000
